@@ -1,8 +1,8 @@
-﻿ID,Module,Type,Technique,Title,Expected,Actual,Status,Evidence_Notes
+ID,Module,Type,Technique,Title,Expected,Actual,Status,Evidence_Notes
 TC-01,Login,Positive,EP,Valid standard user login,Redirected to inventory page,Redirected to /inventory.html and Products displayed,Pass,Verified in Chrome (2026-12-22)
 TC-02,Login,Negative,EP,Invalid password login,Error message displayed,Epic sadface error shown; login blocked,Pass,Verified in Chrome (2026-12-22)
 TC-03,Login,Negative,EP,Locked out user login,Locked out error displayed,Locked out error shown; login blocked,Pass,Verified in Chrome (2026-12-22)
 TC-04,Cart,Positive,EP,Add single item to cart,Cart badge shows 1,Badge updated to 1 and button changed to Remove,Pass,Verified in prior run
 TC-05,Cart,Edge,BVA,Add all products then remove one,Badge decrements accurately,Added 6 items (badge 6); removed 1 item (badge 5),Pass,Verified in Chrome (2026-12-22)
 TC-06,Checkout,Negative,BVA,Empty first name on checkout,Validation error displayed,Error: First Name is required shown; stayed on step one,Pass,Verified in Chrome (2026-12-22)
-TC-07,Checkout,Edge,BVA,1-char vs 100-char postal code,Boundary behavior verified,1-char postal code completed checkout; 100-char check pending,Partial / Pass (1-char),Verified in Chrome (2026-12-22)
+TC-07,Checkout,Edge,BVA,1-char vs 100-char postal code,Boundary behavior verified,1-char and 100-char postal code boundary runs verified in Chrome,Pass,Verified in Chrome (2026-12-22)
