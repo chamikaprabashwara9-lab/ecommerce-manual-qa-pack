@@ -1,4 +1,4 @@
-﻿# End-to-End Manual QA Pack — SauceDemo E-Commerce Web App
+# End-to-End Manual QA Pack — SauceDemo E-Commerce Web App
 
 Practical manual Quality Assurance portfolio pack created from live browser execution on [SauceDemo](https://www.saucedemo.com/) (Swag Labs).
 
@@ -18,9 +18,9 @@ Practical manual Quality Assurance portfolio pack created from live browser exec
 
 ## Latest Execution Snapshot
 
-- **Passed:** `TC-01` (login), `TC-02` (invalid password), `TC-03` (locked-out user), `TC-04` (single item add), `TC-05` (add all 6 items, remove 1 -> badge `5`), `TC-06` (empty first name validation)
-- **Partial / Follow-up:** `TC-07` (1-char postal code completed checkout; 100-char boundary capture pending)
-- **Open / Logged Defects:** `BUG-001` (Low), `BUG-002` (Minor / Needs Re-test)
+- **Passed:** `TC-01` (login), `TC-02` (invalid password), `TC-03` (locked-out user), `TC-04` (single item add), `TC-05` (add all 6 items, remove 1 -> badge `5`), `TC-06` (empty first name validation), `TC-07` (1-char and 100-char postal code boundary checks verified)
+- **Open / Logged Defects:** `BUG-001` (Low — login error banner padding)
+- **Verified / Closed Notes:** `BUG-002` (postal code boundary check completed)
 
 ## Notes
 
