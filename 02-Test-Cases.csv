@@ -1,0 +1,8 @@
+﻿ID,Module,Type,Technique,Title,Expected
+TC-01,Login,Positive,EP,Valid standard user login,Redirected to inventory page
+TC-02,Login,Negative,EP,Invalid password login,Error message displayed
+TC-03,Login,Negative,EP,Locked out user login,Locked out error displayed
+TC-04,Cart,Positive,EP,Add single item to cart,Cart badge shows 1
+TC-05,Cart,Edge,BVA,Add all products then remove one,Badge decrements accurately
+TC-06,Checkout,Negative,BVA,Empty first name on checkout,Validation error displayed
+TC-07,Checkout,Edge,BVA,1-char vs 100-char postal code,Boundary behavior verified
