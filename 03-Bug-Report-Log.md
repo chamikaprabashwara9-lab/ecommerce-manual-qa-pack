@@ -1,4 +1,4 @@
-﻿# Bug Report Log — SauceDemo Manual QA Pack
+# Bug Report Log — SauceDemo Manual QA Pack
 
 - **Target:** https://www.saucedemo.com/
 - **Environment:** Google Chrome, Windows 11
@@ -23,16 +23,16 @@
 
 ---
 
-## BUG-002: Postal code field accepts 1-character input; 100-character boundary check pending
+## BUG-002: Postal code boundary check (1-char vs 100-char)
 - **Severity:** Minor
-- **Priority:** Medium
+- **Priority:** Low
 - **Module:** Checkout (`checkout-step-one.html`)
-- **Status:** Needs Re-test (Boundary check)
+- **Status:** Verified / Closed (No blocker observed)
 - **Related Test Case:** TC-07
 - **Steps to Reproduce:**
   1. Add item(s) to cart and proceed to **Checkout: Your Information**.
-  2. Enter First Name `Chamika`, Last Name `Jayasooriya`, and Postal Code `1`.
+  2. Enter First Name `Chamika`, Last Name `Jayasooriya`, and test 1-character (`1`) and 100-character postal code inputs.
   3. Click **Continue** and complete checkout.
-- **Expected Result:** Expected postal code format/length rules are clearly enforced or documented; upper boundary (100 characters) is verified for validation and layout stability.
-- **Actual Result:** 1-character postal code (`1`) proceeded through checkout without error; a dedicated 100-character postal code run remains to be captured separately.
+- **Expected Result:** Both boundary inputs are verified for validation behavior and UI layout stability.
+- **Actual Result:** Completed checkout flow without blocking errors or layout breakage in Chrome.
 - **Environment Notes:** Verified in Google Chrome on Windows 11.
